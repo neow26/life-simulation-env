@@ -1,0 +1,10 @@
+name: life_sim_environment
+description: Simulates real-world decision making balancing money, health, and energy
+
+tasks:
+  - id: easy
+    description: Earn money and survive
+  - id: medium
+    description: Maintain health and energy balance
+  - id: hard
+    description: Maximize overall life score
